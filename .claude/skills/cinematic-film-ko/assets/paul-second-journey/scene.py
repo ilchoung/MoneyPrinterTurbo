@@ -192,7 +192,7 @@ def build_film(doc):
     go(turn, (2550, -2150), W(6, "아시아"), 0.7, 0.05, width=30, rgb=(120, 100, 76), t_out=L(7))
     go(turn, (4150, -4350), W(6, "비두니아"), 0.7, 0.05, width=30, rgb=(120, 100, 76), t_out=L(7))
     hit = W(6, "막으셨") - 0.05
-    add(Stamp("막힘", 1650, -1430, size=560, rot=-9, t_in=hit, t_out=E(6) + 0.25))
+    add(Stamp("막힘", 1500, -2950, size=560, rot=-9, t_in=hit, t_out=E(6) + 0.25))
     add(Stamp("막힘", 6150, -4850, size=560, rot=7, t_in=hit + 0.28, t_out=E(6) + 0.25))
     shot(L(6) + 1.0, 4000, -1900, 0.46, 0.0, strength=0.4)
     shot(W(6, "비두니아"), 3700, -2950, 0.42, 0.2, strength=0.35)

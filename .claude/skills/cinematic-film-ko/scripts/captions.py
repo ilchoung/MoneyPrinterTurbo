@@ -116,13 +116,13 @@ class Captions:
             x += wd + gap
 
     def _clean(self, cv, c, t):
-        k = self.k; size = 60 * k; f = "labelm"
+        k = self.k; size = 57 * k; f = "labelm"
         txt = self._text(c)
         a = ramp(t, c["t0"] - 0.05, 0.15) * (1 - ramp(t, c["t1"] - 0.12, 0.12))
         g = skia.GradientShader.MakeLinear([skia.Point(0, self.H * 0.745), skia.Point(0, self.H)], [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, int(190 * a))])
         gp = skia.Paint(); gp.setShader(g); cv.drawRect(skia.Rect.MakeXYWH(0, self.H * 0.745, self.W, self.H * 0.255), gp)
         lines = [txt]
-        if text_width(self.res, txt, size, f) > self.W * 0.7:
+        if text_width(self.res, txt, size, f) > self.W * 0.8:
             ws = txt.split(); half = len(ws) // 2 + (len(ws) % 2)
             lines = [" ".join(ws[:half]), " ".join(ws[half:])]
         y0 = self.H * 0.885 - (len(lines) - 1) * size * 1.25
